@@ -14,7 +14,7 @@ export default defineConfig({
   server: {
     port: parseInt(process.env.VITE_PORT || '3000'),
     open: false,
-    allowedHosts: 'all',
+    allowedHosts: true,
     proxy: {
       '/api': {
         target: 'http://localhost:5001',
