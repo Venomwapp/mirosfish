@@ -23,7 +23,9 @@ RUN npm ci \
 # 复制项目源码
 COPY . .
 
-EXPOSE 3000 5001
+ENV VITE_PORT=80
+
+EXPOSE 80 5001
 
 # 同时启动前后端（开发模式）
 CMD ["npm", "run", "dev"]
